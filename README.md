@@ -4,6 +4,8 @@
 
 150 位原創忍者，每位都有一般與覺醒兩套打法。挑一位忍者，點選 CPU 欄位指定對手，或切換成同機雙人，與身旁的朋友對戰。
 
+v1.5.1 修正部分瀏覽器未顯示覺醒頭像的問題。若仍顯示舊版，請關閉所有遊戲分頁後再開啟。
+
 ## 重擊電影
 
 [連播 300 段重擊](https://river-ye.github.io/veilbreak-play/#heavy) · [赤霄的赤焰劈](https://river-ye.github.io/veilbreak-play/#heavy-1) · [望舒的弧月挑](https://river-ye.github.io/veilbreak-play/#heavy-101) · [萬獸的霸天鎚](https://river-ye.github.io/veilbreak-play/#heavy-300)
