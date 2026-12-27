@@ -1,6 +1,6 @@
 // A revision becomes available only after every response is stored.
 const prefix = self.registration.scope+'::'
-const name = prefix+'veilbreak-df0f8089164e3c'
+const name = prefix+'veilbreak-d88550ec2fd1d8'
 const paths = ['index.html','manifest.webmanifest','icon192.png','icon512.png','icon180.png']
 const absolute = rel=>new URL(rel,self.registration.scope).href
 self.addEventListener('install', e=>e.waitUntil((async()=>{
