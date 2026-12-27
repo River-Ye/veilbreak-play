@@ -4,9 +4,17 @@
 
 50 位原創忍者，每位都有一般與覺醒兩套打法。挑一位忍者，點選 CPU 欄位指定對手，或切換成同機雙人，與身旁的朋友對戰。
 
+## 覺醒電影
+
+v1.3.0 為 50 位忍者加入各自的覺醒電影，共 276 個鏡頭。選角時按「變身電影」預覽，或在實戰中達到覺醒條件後按 U。兩人同時覺醒時會依序播放。點「略過」或按 Enter 可略過當前演出。
+
+[連播 50 段變身](https://river-ye.github.io/veilbreak-play/#ascend) · [赤霄的日輪鬼](https://river-ye.github.io/veilbreak-play/#ascend-1) · [潮音的深海祭](https://river-ye.github.io/veilbreak-play/#ascend-2) · [逆鱗的龍王](https://river-ye.github.io/veilbreak-play/#ascend-50)
+
+本次也精修髮束、眼神、手指與衣裝，調整起手、移動、轉身和收招。若容易暈眩，可在系統設定開啟減少動態效果，重新進入遊戲。
+
 ## 奧義電影
 
-v1.2.0 加入 100 段獨立演出，共 586 個鏡頭。選角時點「奧義 ▶」看目前的招式，切換覺醒預覽可看第二段。可拖曳進度、慢放和連播。對戰時奧義命中且未被格擋才會播放。按 Enter 或「略過」回到對戰。
+一般及覺醒奧義有 100 段獨立演出，共 586 個鏡頭。選角時點「奧義 ▶」看目前的招式，切換覺醒造型可看第二段。可拖曳進度、慢放和連播。對戰時奧義命中且未被格擋才會播放。按 Enter 或「略過」回到對戰。
 
 [從第一段開始連播](https://river-ye.github.io/veilbreak-play/#cinema) · [潮音的海樓幻境](https://river-ye.github.io/veilbreak-play/#cinema-4) · [逆鱗的萬龍焚天](https://river-ye.github.io/veilbreak-play/#cinema-100)
 
