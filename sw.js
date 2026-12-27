@@ -1,6 +1,6 @@
 // A revision becomes available only after every response is stored.
 const prefix = self.registration.scope+'::'
-const name = prefix+'veilbreak-a8d7a3caf420e6'
+const name = prefix+'veilbreak-c014f3ea4f3faa'
 const paths = ['index.html','manifest.webmanifest','icon192.png','icon512.png','icon180.png']
 const absolute = rel=>new URL(rel,self.registration.scope).href
 self.addEventListener('install', e=>e.waitUntil((async()=>{
@@ -13,7 +13,8 @@ self.addEventListener('activate',e=>e.waitUntil((async()=>{
 })()))
 self.addEventListener('fetch',e=>{
  if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return
- const url=new URL(e.request.url);url.search=''
+ // Deep links select an in-page movie. They use the same cached document.
+ const url=new URL(e.request.url);url.search='';url.hash=''
  const href=url.href===self.registration.scope?absolute('index.html'):url.href
  if(!paths.some(p=>absolute(p)===href))return
  e.respondWith((async()=>{
