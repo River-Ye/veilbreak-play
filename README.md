@@ -4,13 +4,21 @@
 
 50 位原創忍者，每位都有一般與覺醒兩套打法。挑一位忍者，點選 CPU 欄位指定對手，或切換成同機雙人，與身旁的朋友對戰。
 
+## 忍術電影
+
+[連播 100 段忍術](https://river-ye.github.io/veilbreak-play/#skill) · [赤霄的流火拔刀](https://river-ye.github.io/veilbreak-play/#skill-1) · [潮音的逆潮引](https://river-ye.github.io/veilbreak-play/#skill-4) · [逆鱗的翔龍破](https://river-ye.github.io/veilbreak-play/#skill-100)
+
+v1.4.0 新增 50 位忍者的一般與覺醒忍術電影。每段都有自己的結印手勢、鏡頭順序、走位、特效與剪接時點，共 437 鏡。選角時按「忍術 ▶」可直接看目前形態的演出。先切「覺醒造型」就能預覽另一招。劇場可拖曳、選片、暫停及慢放。
+
+1P 按 L、2P 按數字鍵 3、手機點「忍術」。每次施放只在首次有效命中時播放，揮空與完全格擋不播。按 Enter 或點「略過」回到原本的戰鬥進度。「操作說明」中的「忍術電影」可切換「每次命中」、「每招首次」或「關閉」。每招首次會分開記錄雙方的兩個形態，下一場重算。設定只影響實戰，變身和奧義照常播放。
+
 ## 覺醒電影
 
 v1.3.0 為 50 位忍者加入各自的覺醒電影，共 276 個鏡頭。選角時按「變身電影」預覽，或在實戰中達到覺醒條件後按 U。兩人同時覺醒時會依序播放。點「略過」或按 Enter 可略過當前演出。
 
 [連播 50 段變身](https://river-ye.github.io/veilbreak-play/#ascend) · [赤霄的日輪鬼](https://river-ye.github.io/veilbreak-play/#ascend-1) · [潮音的深海祭](https://river-ye.github.io/veilbreak-play/#ascend-2) · [逆鱗的龍王](https://river-ye.github.io/veilbreak-play/#ascend-50)
 
-本次也精修髮束、眼神、手指與衣裝，調整起手、移動、轉身和收招。若容易暈眩，可在系統設定開啟減少動態效果，重新進入遊戲。
+若容易暈眩，可在系統設定開啟減少動態效果，重新進入遊戲。
 
 ## 奧義電影
 
