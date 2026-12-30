@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96">
+  <title>朔刃 · 破月忍者</title>
+  <defs>
+    <linearGradient id="night" x2=".3" y2="1">
+      <stop stop-color="#2d315a"/><stop offset="1" stop-color="#080b1d"/>
+    </linearGradient>
+    <linearGradient id="moon" x2="0" y2="1">
+      <stop stop-color="#ff8d49"/><stop offset=".6" stop-color="#ff322e"/><stop offset="1" stop-color="#ba0936"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="22" fill="url(#night)"/>
+  <circle cx="48" cy="47" r="39" fill="url(#moon)"/>
+  <path fill="#141329" d="M13 64 29 46Q30 23 57 19L47 25Q69 21 72 45L82 56 70 55 68 68 51 80 25 68 37 60Z"/>
+  <path fill="#393456" d="M29 45Q35 28 59 28L46 33 63 31 41 43Z"/>
+  <path fill="#ffefc6" d="m34 43 22 5 2 6-16-1Zm27 5 11-9-3 11-8 3Z"/>
+  <path fill="#ed173c" d="M5 46Q21 51 37 59L20 57 8 62 14 54ZM8 74Q20 58 45 60L29 66Z"/>
+  <path fill="#fffbe6" d="M11 87Q65 62 90 15 75 60 34 80Z"/>
+</svg>
