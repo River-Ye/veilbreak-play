@@ -5,29 +5,29 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#0b101e">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>朔刃 VEILBREAK｜2.5D 忍者格鬥遊戲</title>
+<title>朔刃 VEILBREAK｜免費忍者格鬥遊戲，單人挑戰與同機雙人對戰</title>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48Y2lyY2xlIGN4PSI2NCIgY3k9IjY0IiByPSI1NiIgZmlsbD0iI2Y5M2IyZSIvPjxwYXRoIGQ9Ik01IDcyIDQzIDI0IDczIDE2IDUwIDM3IDgyIDMyIDI4IDk0IDM2IDYxWk0xMjAgNTMgODUgMTA0IDQ2IDExNCA3MiA4OSA0NiA5NiAxMDAgMzQgODkgNjhaIiBmaWxsPSIjMTAxMzI2Ii8+PHBhdGggZD0iTTYgMTIzIDY2IDUwIDY5IDU3IDEyMyA0IDYxIDg0IDYwIDc1WiIgZmlsbD0iI2ZmZjdlNSIvPjwvc3ZnPgo=">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon192.png">
 <link rel="canonical" href="https://veilbreak.riverye.com/">
-<meta name="description" content="《朔刃 VEILBREAK》是 2.5D 格鬥遊戲，可從 150 位原創忍者中選角，每位都有一般與覺醒招式。用電腦或手機挑戰 AI，也能在同一台電腦雙人對戰。支援離線遊玩。">
+<meta name="description" content="免費玩 2.5D 忍者格鬥遊戲《朔刃 VEILBREAK》。從 150 位忍者中選角，用手機或電腦挑戰 AI，或和朋友共用一台電腦雙人對戰。練習三連擊、忍術與覺醒，支援離線遊玩。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="朔刃 VEILBREAK｜2.5D 忍者格鬥遊戲">
+<meta property="og:title" content="朔刃 VEILBREAK｜免費忍者格鬥遊戲，單人挑戰與同機雙人對戰">
 <meta property="og:url" content="https://veilbreak.riverye.com/">
-<meta property="og:description" content="《朔刃 VEILBREAK》是 2.5D 格鬥遊戲，可從 150 位原創忍者中選角，每位都有一般與覺醒招式。用電腦或手機挑戰 AI，也能在同一台電腦雙人對戰。支援離線遊玩。">
+<meta property="og:description" content="免費玩 2.5D 忍者格鬥遊戲《朔刃 VEILBREAK》。從 150 位忍者中選角，用手機或電腦挑戰 AI，或和朋友共用一台電腦雙人對戰。練習三連擊、忍術與覺醒，支援離線遊玩。">
 <meta property="og:image" content="https://veilbreak.riverye.com/icon512.png">
 <meta property="og:image:alt" content="朔刃 VEILBREAK 遊戲圖示">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"朔刃 VEILBREAK","url":"https://veilbreak.riverye.com/","image":"https://veilbreak.riverye.com/icon512.png","description":"《朔刃 VEILBREAK》是 2.5D 格鬥遊戲，可從 150 位原創忍者中選角，每位都有一般與覺醒招式。用電腦或手機挑戰 AI，也能在同一台電腦雙人對戰。支援離線遊玩。","inLanguage":"zh-Hant","genre":"格鬥遊戲","gamePlatform":"Web browser","playMode":["https://schema.org/SinglePlayer","https://schema.org/MultiPlayer"]}</script>
-<link rel="stylesheet" href="./game-c8b0259376eb0c.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"朔刃 VEILBREAK","url":"https://veilbreak.riverye.com/","image":"https://veilbreak.riverye.com/icon512.png","description":"免費玩 2.5D 忍者格鬥遊戲《朔刃 VEILBREAK》。從 150 位忍者中選角，用手機或電腦挑戰 AI，或和朋友共用一台電腦雙人對戰。練習三連擊、忍術與覺醒，支援離線遊玩。","inLanguage":"zh-Hant","genre":"格鬥遊戲","gamePlatform":"Web browser","isAccessibleForFree":true,"playMode":["https://schema.org/SinglePlayer","https://schema.org/MultiPlayer"]}</script>
+<link rel="stylesheet" href="./game-a3102ad64abcc7.css">
 </head>
 <body>
 <canvas id="arena" aria-hidden="true"></canvas>
 <main id="menu">
 <div id="figure"></div><div class="panel"></div>
 <header>
-  <div class="brand"><span class="crest"></span><div>朔刃<small>VEILBREAK</small></div></div>
+  <h1 class="brand"><span class="crest"></span><span>朔刃 <small>VEILBREAK</small></span></h1>
   <nav><button id="solo" class="active"><i data-icon="solo"></i>單人對戰</button><button id="duo"><i data-icon="duo"></i>同機雙人</button></nav>
   <aside>
    <button id="download" class="tool" title="檢查離線狀態" aria-label="檢查離線狀態"><i data-icon="download"></i><span id="offline">離線版</span></button>
@@ -38,7 +38,7 @@
 </header>
 <section id="hero">
  <div class="bio"><span id="serial"></span><b id="epithet"></b><em id="role"></em></div>
- <h1 id="name"></h1>
+ <h2 id="name"></h2>
  <div id="looks"><button id="form"><i data-icon="flame"></i><span>覺醒造型</span></button><button id="watchRise">變身電影 <i>▶</i></button></div>
  <div class="tech"><button id="watchChain" title="預覽輕擊三連擊電影"><span>三連</span> <b id="chainName"></b><i>▶</i></button><button id="watchHeavy" title="預覽重擊電影"><span>重擊</span> <b id="heavyName"></b><i>▶</i></button><button id="watchSkill" title="預覽忍術電影"><span>忍術</span> <b id="skillName"></b><i>▶</i></button><button id="watch" title="預覽奧義電影"><span>奧義</span> <b id="ultName"></b><i>▶</i></button></div>
  <p id="tip"></p>
@@ -74,9 +74,9 @@
 </div>
 <dialog id="modal"><article id="sheet"></article></dialog>
 <div id="rotate"><i data-icon="rotate"></i>請將手機轉為橫向，繼續對戰</div>
-<div id="loading"><div class="brand"><span class="crest"></span><div>朔刃<small>VEILBREAK</small></div></div><div id="intro">《朔刃 VEILBREAK》是 2.5D 格鬥遊戲。從 150 位忍者中選擇你的角色。按住輕擊打出三連擊，累積能量後覺醒，換上另一套招式。</div><noscript>請開啟 JavaScript 後重新啟動遊戲。</noscript><p>正在準備道場…</p></div>
+<div id="loading"><div class="brand"><span class="crest"></span><div>朔刃<small>VEILBREAK</small></div></div><div id="intro">《朔刃 VEILBREAK》是免費 2.5D 忍者格鬥遊戲。從 150 位忍者中選角，挑戰電腦或和朋友同機雙人對戰。按住輕擊打出三連擊，覺醒後再試另一套招式。 <a href="./guide.html" target="_blank" rel="noopener">雙人按鍵與招式教學</a></div><noscript>請開啟 JavaScript 後重新啟動遊戲。</noscript><p>正在準備道場…</p></div>
 
-<script type="module" src="./game-e8617fcd8aeeb9.js"></script><template id="licenses">The MIT License
+<script type="module" src="./game-de4aca5cb0b23f.js"></script><template id="licenses">The MIT License
 
 Copyright © 2010-2025 three.js authors
 

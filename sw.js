@@ -1,7 +1,7 @@
 // A revision becomes available only after every response is stored.
 const prefix = self.registration.scope+'::'
-const name = prefix+'veilbreak-4c49d219867940'
-const paths = ['index.html','manifest.webmanifest','icon192.png','icon512.png','icon180.png',...["game-5f88a4cf539ff8.webp","game-081c4a4f1b637b.webp","game-c8b0259376eb0c.css","game-23eadaece850f2.js","game-e8617fcd8aeeb9.js"]]
+const name = prefix+'veilbreak-f009d98cad11d9'
+const paths = ['index.html','guide.html','manifest.webmanifest','icon192.png','icon512.png','icon180.png',...["game-5f88a4cf539ff8.webp","game-081c4a4f1b637b.webp","game-a3102ad64abcc7.css","game-23eadaece850f2.js","game-de4aca5cb0b23f.js"]]
 const absolute = rel=>new URL(rel,self.registration.scope).href
 self.addEventListener('install', e=>e.waitUntil((async()=>{
  const cache=await caches.open(name)

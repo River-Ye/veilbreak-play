@@ -337,4 +337,4 @@ body[data-strike="1"] #bill:after{content:'I  ／  III'}
 body[data-strike="2"] #bill:after{content:'II  ／  III'}
 body[data-strike="3"] #bill:after{content:'III  ／  III'}
 
-#loading{padding:4vw;text-align:center}#intro{max-width:29em;line-height:1.8;text-wrap:balance}@media(scripting:none){#loading p{display:none}}
+#loading{padding:4vw;text-align:center;overflow:auto;justify-content:safe center}#intro a,#sheet a{color:#9be0ff;text-underline-offset:.2em}#intro{max-width:29em;line-height:1.8;text-wrap:balance}@media(scripting:none){#loading p{display:none}}

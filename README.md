@@ -1,6 +1,6 @@
 # 朔刃 VEILBREAK
 
-[直接遊玩](https://veilbreak.riverye.com/) · [下載電腦離線版](https://github.com/River-Ye/veilbreak-play/releases/latest/download/Veilbreak.html)
+[直接遊玩](https://veilbreak.riverye.com/) · [雙人對戰按鍵與操作教學](https://veilbreak.riverye.com/guide.html) · [下載電腦離線版](https://github.com/River-Ye/veilbreak-play/releases/latest/download/Veilbreak.html)
 
 150 位原創忍者，每位都有一般與覺醒兩套打法。挑一位忍者，點選 CPU 欄位指定對手，或切換成同機雙人，與身旁的朋友對戰。
 
